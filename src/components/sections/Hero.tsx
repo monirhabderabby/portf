@@ -101,7 +101,7 @@ export function Hero() {
           className="mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row"
         >
           <MagneticButton href="#projects" size="lg" className="w-full sm:w-auto">
-            Projects
+            View Projects
             <ArrowDown size={16} className="transition-transform group-hover:translate-y-0.5" />
           </MagneticButton>
           <MagneticButton
